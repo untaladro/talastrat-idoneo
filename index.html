@@ -1085,7 +1085,7 @@ kbd{font-family:var(--mono);font-size:11px;background:var(--panel2);border:1px s
 
   <div class="sect" data-tab="rendir"><h2>Historial</h2><div class="statline" id="statline"></div><div class="card"><div id="histBody"></div></div></div>
 
-  <div class="foot wrap" style="padding-left:0;padding-right:0"><p class="note" style="margin:0">Simulador no oficial, sin vínculo ni aval de la Comisión Nacional de Valores. <button class="linkbtn" type="button" data-help>Fuentes y ayuda</button> · <a class="linkbtn donate-link" href="https://mpago.la/1Vv615N" target="_blank" rel="noopener" onclick="track('click_donacion',{lugar:'pie'})">☕ Invitame un cafecito</a></p>
+  <div class="foot wrap" style="padding-left:0;padding-right:0"><p class="note" style="margin:0">Simulador no oficial, sin vínculo ni aval de la Comisión Nacional de Valores. <button class="linkbtn" type="button" data-help>Fuentes y ayuda</button> · <a class="linkbtn donate-link" href="https://mpago.la/2Ai4Ci8" target="_blank" rel="noopener" onclick="track('click_donacion',{lugar:'pie'})">☕ Invitame un cafecito</a></p>
   </div>
 </div>
 
@@ -2580,7 +2580,7 @@ function renderResults(correct,pct){
       <div class="bar"><i style="width:${Math.round(pct*100)}%"></i><span class="thr"></span></div>
       <div class="vs" style="margin-top:10px">${esc(EX.label)} · ${fmtDur(secs)}${EX.timeLimit?` de ${fmtDur(EX.timeLimit)}`:""}${EX.byTime?" · se acabó el tiempo":""} · ${fmtDur(secs/n)} por pregunta</div>
     </div>`;
-  v.insertAdjacentHTML('beforeend',`<div class="donate-box"><span>Si el simulador te sirvió, invitale un cafecito a Taladrín. Es gratis y seguirá así.</span> <a class="linkbtn donate-link" href="https://mpago.la/1Vv615N" target="_blank" rel="noopener" onclick="track('click_donacion',{lugar:'resultado',aprobo:${pass}})">☕ Invitame un cafecito</a></div>`);
+  v.insertAdjacentHTML('beforeend',`<div class="donate-box"><span>Si el simulador te sirvió, invitale un cafecito a Taladrín. Es gratis y seguirá así.</span> <a class="linkbtn donate-link" href="https://mpago.la/2Ai4Ci8" target="_blank" rel="noopener" onclick="track('click_donacion',{lugar:'resultado',aprobo:${pass}})">☕ Invitame un cafecito</a></div>`);
   const mods={};
   EX.items.forEach(it=>{const b=mods[it.q.m]=mods[it.q.m]||{n:0,ok:0,t:0};b.n++;b.t+=it.spent;if(it.sel!==null&&it.opts[it.sel].ok)b.ok++;});
   $('cardMods').innerHTML=`<h3>Resultado por módulo</h3><table><thead><tr><th>Mód.</th><th>Contenido</th><th class="num">Correctas</th><th style="width:90px">Nivel</th><th class="num">Tiempo</th></tr></thead><tbody>`+
